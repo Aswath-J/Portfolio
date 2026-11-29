@@ -134,7 +134,15 @@ console.log(window.location);
     }  
 
 
+ //   Experience   =========================
 
+
+function experience_bt(){
+           
+          window.location.href = "#experience";
+         
+          
+    }  
 
      
        // Projects Button ========================
